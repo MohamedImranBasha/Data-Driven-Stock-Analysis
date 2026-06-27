@@ -1,0 +1,7 @@
+pandas
+numpy
+pyaml
+sqlalchemy
+seaborn
+matplotlib
+streamlit
