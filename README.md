@@ -136,7 +136,7 @@ Stock_Market_Analysis/
 
 Author
 
-Mohamed Imran Basha A
+MohamedImranBasha
 Data Analyst | Business Intelligence | Python + Power BI + SQL
 Chennai, India
 
